@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1901-find-a-peak-element-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1901-find-a-peak-element-ii) |
 ## Prefix Sum
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0703-kth-largest-element-in-a-stream) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 ## Math
 |  |
 | ------- |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0875-koko-eating-bananas](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0875-koko-eating-bananas) |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Tree
 |  |
@@ -407,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1901-find-a-peak-element-ii) |
 ## Algorithm X
 |  |
@@ -461,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -490,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 ## DP on Trees
 |  |
 | ------- |
@@ -508,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1020-number-of-enclaves) |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 ## Database
 |  |
 | ------- |
@@ -569,4 +576,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0127-word-ladder) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
