@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0542-01-matrix) |
 | [0621-task-scheduler](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0621-task-scheduler) |
 | [0733-flood-fill](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [0846-hand-of-straights](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0875-koko-eating-bananas) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [0875-koko-eating-bananas](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0875-koko-eating-bananas) |
 | [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1901-find-a-peak-element-ii) |
@@ -412,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0733-flood-fill) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -466,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0802-find-eventual-safe-states) |
@@ -496,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0802-find-eventual-safe-states) |
@@ -521,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0547-number-of-provinces) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1020-number-of-enclaves) |
 | [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
@@ -594,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -612,4 +620,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Minimax
+|  |
+| ------- |
+| [0778-swim-in-rising-water](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0778-swim-in-rising-water) |
 <!---LeetCode Topics End-->
