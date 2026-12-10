@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0802-find-eventual-safe-states) |
@@ -493,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0802-find-eventual-safe-states) |
@@ -545,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0802-find-eventual-safe-states) |
@@ -589,12 +593,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1631-path-with-minimum-effort](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1631-path-with-minimum-effort) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1976-number-of-ways-to-arrive-at-destination) |
