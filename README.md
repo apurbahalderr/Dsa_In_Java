@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0048-rotate-image) |
+| [0062-unique-paths](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0189-rotate-array) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0070-climbing-stairs) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0198-house-robber) |
@@ -666,4 +668,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1192-critical-connections-in-a-network](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1192-critical-connections-in-a-network) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
