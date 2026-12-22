@@ -1,12 +1,11 @@
 class Solution {
-    public int maxProfit(int[] arr) {
-        int maxProfit = 0;
-    int mini = arr[0];
-    for (int i = 1; i < arr.length; i++) {
-      int curProfit = arr[i] - mini;
-      maxProfit = Math.max(maxProfit, curProfit);
-      mini = Math.min(mini, arr[i]);
-    }
-    return maxProfit;
+    public int maxProfit(int[] prices) {
+        int min = Integer.MAX_VALUE, max = 0;
+        for(int i = 0; i < prices.length; i++) {
+            min = Math.min(min,prices[i]);
+            max = Math.max(prices[i] - min,max);
+        }
+
+        return max;
     }
 }
