@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0076-minimum-window-substring) |
+| [0125-valid-palindrome](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0127-word-ladder) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0189-rotate-array) |
 | [0295-find-median-from-data-stream](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0295-find-median-from-data-stream) |
 | [0455-assign-cookies](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0455-assign-cookies) |
