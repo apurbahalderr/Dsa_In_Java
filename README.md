@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0213-house-robber-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0215-kth-largest-element-in-an-array) |
+| [0300-longest-increasing-subsequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0347-top-k-frequent-elements) |
@@ -281,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0213-house-robber-ii) |
+| [0300-longest-increasing-subsequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0322-coin-change](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0416-partition-equal-subset-sum) |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0300-longest-increasing-subsequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0300-longest-increasing-subsequence) |
 | [0450-delete-node-in-a-bst](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0450-delete-node-in-a-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0700-search-in-a-binary-search-tree) |
@@ -739,4 +742,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0014-longest-common-prefix) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
