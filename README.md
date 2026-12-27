@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0992-subarrays-with-k-different-integers](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0992-subarrays-with-k-different-integers) |
+| [1048-longest-string-chain](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1048-longest-string-chain) |
 | [1248-count-number-of-nice-subarrays](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0678-valid-parenthesis-string) |
 | [0721-accounts-merge](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0721-accounts-merge) |
+| [1048-longest-string-chain](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1048-longest-string-chain) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -129,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1020-number-of-enclaves) |
+| [1048-longest-string-chain](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1049-last-stone-weight-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1248-count-number-of-nice-subarrays](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1248-count-number-of-nice-subarrays) |
@@ -163,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0721-accounts-merge) |
 | [0846-hand-of-straights](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0846-hand-of-straights) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1048-longest-string-chain](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1048-longest-string-chain) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -244,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0455-assign-cookies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0876-middle-of-the-linked-list](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0876-middle-of-the-linked-list) |
+| [1048-longest-string-chain](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1048-longest-string-chain) |
 ## String Matching
 |  |
 | ------- |
@@ -300,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0877-stone-game](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0877-stone-game) |
 | [0931-minimum-falling-path-sum](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0931-minimum-falling-path-sum) |
+| [1048-longest-string-chain](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1048-longest-string-chain) |
 | [1049-last-stone-weight-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1049-last-stone-weight-ii) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
