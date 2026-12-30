@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0877-stone-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1248-count-number-of-nice-subarrays) |
+| [2235-add-two-integers](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/2235-add-two-integers) |
 ## Counting Sort
 |  |
 | ------- |
