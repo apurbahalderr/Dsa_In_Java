@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 | [0347-top-k-frequent-elements](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0355-design-twitter) |
 | [0387-first-unique-character-in-a-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0387-first-unique-character-in-a-string) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0127-word-ladder) |
+| [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0387-first-unique-character-in-a-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0424-longest-repeating-character-replacement) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0135-candy) |
+| [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0189-rotate-array](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0198-house-robber) |
@@ -299,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0213-house-robber-ii) |
@@ -676,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0509-fibonacci-number) |
 ## Topological Sort
 |  |
@@ -772,6 +777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -791,4 +797,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0583-delete-operation-for-two-strings) |
 | [1092-shortest-common-supersequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1143-longest-common-subsequence) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
