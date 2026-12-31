@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0127-word-ladder) |
+| [0132-palindrome-partitioning-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0387-first-unique-character-in-a-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0387-first-unique-character-in-a-string) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0132-palindrome-partitioning-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0198-house-robber) |
