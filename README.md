@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0721-accounts-merge) |
 | [1048-longest-string-chain](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1092-shortest-common-supersequence) |
+| [1106-parsing-a-boolean-expression](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0503-next-greater-element-ii) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0678-valid-parenthesis-string) |
+| [1106-parsing-a-boolean-expression](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1106-parsing-a-boolean-expression) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Monotonic Stack
 |  |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0002-add-two-numbers) |
 | [0044-wildcard-matching](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0044-wildcard-matching) |
 | [0509-fibonacci-number](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0509-fibonacci-number) |
+| [1106-parsing-a-boolean-expression](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/1106-parsing-a-boolean-expression) |
 ## Design
 |  |
 | ------- |
