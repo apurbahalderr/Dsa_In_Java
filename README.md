@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0347-top-k-frequent-elements](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0355-design-twitter) |
 | [0387-first-unique-character-in-a-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0387-first-unique-character-in-a-string) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0127-word-ladder) |
 | [0132-palindrome-partitioning-ii](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0387-first-unique-character-in-a-string](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0424-longest-repeating-character-replacement) |
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0173-binary-search-tree-iterator) |
+| [0208-implement-trie-prefix-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0208-implement-trie-prefix-tree) |
 | [0295-find-median-from-data-stream](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0295-find-median-from-data-stream) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0355-design-twitter](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0355-design-twitter) |
@@ -799,6 +802,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0139-word-break) |
+| [0208-implement-trie-prefix-tree](https://github.com/apurbahalderr/Dsa_In_Java/tree/master/0208-implement-trie-prefix-tree) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
